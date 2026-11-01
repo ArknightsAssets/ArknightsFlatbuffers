@@ -1,4 +1,4 @@
-// https://github.com/MooncellWiki/OpenArknightsFBS/commit/dbbc98306982259956f271b71c7fb63a05cdd5d5
+// https://github.com/MooncellWiki/OpenArknightsFBS/commit/6b17ffebbfcc5cc5a9c743eb69822f8e8294e739
 // This file is auto-generated, see https://github.com/MooncellWiki/OpenArknightsFBS for details.
 enum enum__Torappu_SpecialOperatorTargetType : int {
     NONE = 0,
@@ -92,6 +92,7 @@ table clz_Torappu_AttributesData {
     tauntLevel: int; 
     massLevel: int; 
     baseForceLevel: int; 
+    blockVolume: int; 
     stunImmune: bool; 
     silenceImmune: bool; 
     sleepImmune: bool; 
@@ -206,6 +207,9 @@ enum enum__Torappu_ItemType : int {
     STICKER = 92,
     ARKHUB = 93,
     LINKAGE_TKT_GACHA = 94,
+    AUTOCHESS_SKIN = 95,
+    AUTOCHESS_MISSION_POINT = 96,
+    OPEN_SERVER_CREDIT = 97,
 }
 
 table clz_Torappu_ItemBundle {
@@ -414,6 +418,7 @@ table clz_Torappu_AttributesDeltaData {
     tauntLevel: int; 
     massLevel: int; 
     baseForceLevel: int; 
+    blockVolume: int; 
     stunImmune: bool; 
     silenceImmune: bool; 
     sleepImmune: bool; 
