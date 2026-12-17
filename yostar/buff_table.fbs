@@ -1,5 +1,5 @@
+// https://github.com/MooncellWiki/OpenArknightsFBS/commit/8762dd117a04e5815bfe2535569a17fbb8fe4d9b
 // This file is auto-generated, see https://github.com/MooncellWiki/OpenArknightsFBS for details.
-// YoStar version
 enum enum__Torappu_AbnormalFlag : int {
     STUNNED = 0,
     SP_RECOVER_STOPPED = 1,
@@ -43,7 +43,11 @@ enum enum__Torappu_AbnormalFlag : int {
     PALSY = 39,
     PALSYING = 40,
     ATTRACTED = 41,
-    E_NUM = 42,
+    FEARED_PRIVATE = 42,
+    DOZE = 43,
+    TELEPORTED = 44,
+    GROUND_BOUND = 45,
+    E_NUM = 46,
 }
 
 enum enum__Torappu_AbnormalCombo : int {
@@ -89,7 +93,9 @@ enum enum__Torappu_AttributeType : int {
     DAMAGE_HITRATE_PHYSICAL = 33,
     DAMAGE_HITRATE_MAGICAL = 34,
     EP_BREAK_RECOVER_SPEED = 35,
-    E_NUM = 36,
+    SLOW_DOWN = 36,
+    BLOCK_RADIUS_SCALE = 37,
+    E_NUM = 38,
 }
 
 enum enum__Torappu_AttributeModifierData_AttributeModifier_FormulaItemType : int {
@@ -137,6 +143,7 @@ enum enum__Torappu_BuffData_OnEventPriority : int {
     LOW_PRIORITY = -1000,
     LOWER_PRIORITY = -2000,
     LOWEST_PRIORITY = -3000,
+    TITI_DOZE_PRIORITY = -4000,
 }
 
 enum enum__Torappu_LifeType : ubyte {
@@ -162,6 +169,7 @@ table clz_Torappu_BuffData {
     isStunnable: bool; 
     isFreezable: bool; 
     isLevitatable: bool; 
+    isGroundBoundable: bool; 
     statusResistable: enum__Torappu_BuffData_StatusResistable; 
     templateKey: string; 
     disableOverride: bool; 
@@ -189,6 +197,7 @@ table clz_Torappu_BuffData {
     priorityBBKeys: [string]; 
     stripBlackboardParamsWithBuffKey: bool; 
     blackboard: [clz_Torappu_Blackboard_DataPair]; 
+    enableInitDirectionFromSource: bool; 
 }
 
 table dict__string__clz_Torappu_BuffData {
